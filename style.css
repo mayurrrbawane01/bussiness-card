@@ -15,9 +15,9 @@ body{
     display: flex;
     justify-content: space-around;
     text-align: center;
-    background-color: #ffccd5;
+    background-color: #ecf8f8;
     color: #2b2839;
-    border-bottom: 10px solid #590d22;
+    border-bottom: 10px solid #e6beae;
     
 }
 .italic{
@@ -25,4 +25,5 @@ body{
 }
 .border-blue{
     border: 1px dotted blue;
+
 }
